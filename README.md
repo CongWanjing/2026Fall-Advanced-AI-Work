@@ -47,3 +47,7 @@ python baseline.py run --out runs/baseline-1.5b --operator 组员姓名
 - 试跑结果在汇总中标为 `smoke`。正式基线与后续改进的结果均应覆盖 200 题。
 
 来源：[C-Eval 官方项目](https://github.com/hkust-nlp/ceval) · [C-Eval 数据（CC BY-NC-SA 4.0）](https://huggingface.co/datasets/ceval/ceval-exam) · [Qwen2.5-1.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct) · [Qwen2.5-0.5B-Instruct](https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct)
+
+## 正式基线结果
+
+200 题答对 139 题（69.5%）。[中文实验报告](runs/baseline-1.5b/report.md) · [汇总指标](runs/baseline-1.5b/summary.json) · [逐题记录](runs/baseline-1.5b/predictions.jsonl)
