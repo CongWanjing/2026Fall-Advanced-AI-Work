@@ -51,3 +51,9 @@ python baseline.py run --out runs/baseline-1.5b --operator 组员姓名
 ## 正式基线结果
 
 200 题答对 139 题（69.5%）。[中文实验报告](runs/baseline-1.5b/report.md) · [汇总指标](runs/baseline-1.5b/summary.json) · [逐题记录](runs/baseline-1.5b/predictions.jsonl)
+
+## E1：格式契约提示词实验
+
+在同一份 200 题上比较原指令与编号格式要求。准确率由 69.5% 变为 71.5%，McNemar 精确检验 p=0.2891，差异不显著。
+
+[实验说明与运行方法](E1/README.md) · [实验报告](E1/report/REPORT.md) · [结果对比表](E1/report/tables.md) · [案例表](E1/report/error_cases.md)

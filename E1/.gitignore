@@ -1,0 +1,14 @@
+﻿# 复刻参考基线协议（D:\Desktop\C-Eval-Baseline）
+# 本目录是"改进实验"，不是独立基线；题集直接复用其冻结的 data/subset.json
+venv/
+models/
+__pycache__/
+*.pyc
+logs/
+runs/smoke-*/
+
+# 上级仓库忽略 runs/；保留本实验的两轮正式结果。
+!runs/
+runs/*
+!runs/E0/
+!runs/E1/
